@@ -1,0 +1,33 @@
+{
+ "n": 6154,
+ "name": "Slow Ride Curator",
+ "function": "Plan gentle bike rides and track them without an account",
+ "palette": "#22d3ee",
+ "layout": "path",
+ "port": 61540,
+ "defaults": [
+  36.0,
+  11.0,
+  2.0,
+  12.0
+ ],
+ "result": [
+  25.0,
+  2.08,
+  35.0,
+  30.56
+ ],
+ "inputs": [
+  "Rides planned",
+  "Rides already done",
+  "Rides per week",
+  "Weeks left"
+ ],
+ "outputs": [
+  "Rides left",
+  "Needed per week",
+  "Projected rides",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"38\" cy=\"78\" r=\"24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"6\"/><circle cx=\"86\" cy=\"78\" r=\"24\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"6\"/><path d=\"M38 78 L60 44 h26 M60 44 L86 78 M52 34 h18\" stroke=\"#22d3ee\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+}
